@@ -1,38 +1,130 @@
-.App {
-  text-align: center;
+/* Global Reset */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Body Theme */
+
+body{
+font-family:'Poppins',sans-serif;
+background:#0f0f0f;
+color:#ffffff;
+line-height:1.6;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* Main container spacing for all pages */
+
+.page-container{
+max-width:1200px;
+margin:auto;
+padding:80px 20px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+/* Section spacing */
+
+section{
+margin-bottom:80px;
 }
 
-.App-link {
-  color: #61dafb;
+/* Headings */
+
+h1{
+font-size:40px;
+margin-bottom:20px;
+text-align:center;
+letter-spacing:1px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+h2{
+font-size:28px;
+margin-bottom:15px;
+}
+
+h3{
+font-size:20px;
+margin-bottom:10px;
+}
+
+/* Paragraph */
+
+p{
+color:#d1d1d1;
+font-size:16px;
+line-height:1.7;
+}
+
+/* Buttons */
+
+.btn{
+display:inline-block;
+padding:12px 25px;
+background:#ff7a00;
+color:#fff;
+border-radius:8px;
+text-decoration:none;
+font-weight:500;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#ff9a33;
+transform:translateY(-2px);
+}
+
+/* Card Style (used for projects, blogs, services) */
+
+.card{
+background:#1a1a1a;
+border-radius:12px;
+border:1px solid #2a2a2a;
+padding:20px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+border-color:#ff7a00;
+box-shadow:0 10px 25px rgba(255,122,0,0.25);
+}
+
+/* Grid Layout */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+/* Decorative Glow */
+
+.glow-bg::before{
+content:"";
+position:absolute;
+width:300px;
+height:300px;
+background:radial-gradient(circle,#ff7a00 0%,transparent 70%);
+top:-120px;
+right:-120px;
+opacity:0.25;
+}
+
+/* Responsive */
+
+@media (max-width:768px){
+
+h1{
+font-size:28px;
+}
+
+h2{
+font-size:22px;
+}
+
+.page-container{
+padding:60px 15px;
+}
+
 }

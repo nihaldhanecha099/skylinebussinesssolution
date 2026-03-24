@@ -1,0 +1,106 @@
+.influencer-container{
+max-width:1100px;
+margin:80px auto;
+padding:60px 40px;
+background:linear-gradient(135deg,#0f172a,#020617); /* dark theme */
+border-radius:12px;
+box-shadow:0 12px 30px rgba(0,0,0,0.4);
+font-family:'Poppins',sans-serif;
+line-height:1.8;
+color:#e2e8f0;
+}
+
+/* Main Heading */
+
+.influencer-container h1{
+font-size:38px;
+text-align:center;
+margin-bottom:25px;
+color:#f1f5f9;
+position:relative;
+}
+
+/* underline */
+
+.influencer-container h1::after{
+content:"";
+width:80px;
+height:4px;
+background:linear-gradient(90deg,#a855f7,#ec4899);
+display:block;
+margin:10px auto;
+border-radius:4px;
+}
+
+/* Paragraph */
+
+.influencer-container p{
+font-size:17px;
+color:#94a3b8;
+margin-bottom:20px;
+text-align:center;
+}
+
+/* Section Titles */
+
+.influencer-container h2{
+margin-top:35px;
+margin-bottom:15px;
+font-size:24px;
+color:#c084fc;
+}
+
+/* List Layout */
+
+.influencer-container ul{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+padding:0;
+}
+
+/* List Cards */
+
+.influencer-container li{
+list-style:none;
+background:#111827;
+padding:14px 18px;
+border-radius:8px;
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+font-size:15px;
+transition:0.3s;
+border-left:4px solid #a855f7;
+color:#e5e7eb;
+}
+
+/* Hover effect */
+
+.influencer-container li:hover{
+transform:translateY(-4px);
+box-shadow:0 10px 20px rgba(0,0,0,0.5);
+background:#1e293b;
+}
+
+/* Brand Highlight */
+
+.influencer-container strong{
+color:#ec4899;
+}
+
+/* Responsive */
+
+@media (max-width:768px){
+
+.influencer-container{
+padding:40px 20px;
+}
+
+.influencer-container h1{
+font-size:28px;
+}
+
+.influencer-container ul{
+grid-template-columns:1fr;
+}
+
+}

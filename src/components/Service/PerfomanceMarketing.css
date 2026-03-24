@@ -1,0 +1,113 @@
+.performance-container{
+max-width:1100px;
+margin:80px auto;
+padding:60px 40px;
+border-radius:16px;
+background:#0f0f0f;
+box-shadow:0 20px 50px rgba(0,0,0,0.6);
+font-family:'Poppins',sans-serif;
+position:relative;
+overflow:hidden;
+color:#ffffff;
+line-height:1.8;
+}
+
+/* Decorative glow */
+
+.performance-container::before{
+content:"";
+position:absolute;
+width:300px;
+height:300px;
+background:radial-gradient(circle,#f97316 0%,transparent 70%);
+top:-120px;
+right:-120px;
+opacity:0.25;
+}
+
+/* Main Heading */
+
+.performance-container h1{
+font-size:40px;
+text-align:center;
+margin-bottom:25px;
+color:#ffffff;
+letter-spacing:1px;
+}
+
+/* Paragraph */
+
+.performance-container p{
+font-size:17px;
+color:#d1d1d1;
+margin-bottom:25px;
+text-align:center;
+line-height:1.6;
+}
+
+/* Section Titles */
+
+.performance-container h2{
+margin-top:35px;
+margin-bottom:15px;
+color:#f97316;
+font-size:24px;
+border-bottom:2px solid #f97316;
+display:inline-block;
+padding-bottom:5px;
+}
+
+/* List Layout */
+
+.performance-container ul{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:18px;
+margin-top:15px;
+padding:0;
+}
+
+/* List Cards */
+
+.performance-container li{
+list-style:none;
+background:#1a1a1a;
+padding:15px 18px;
+border-radius:10px;
+font-size:15px;
+border:1px solid #2a2a2a;
+transition:0.35s;
+}
+
+/* Hover effect */
+
+.performance-container li:hover{
+transform:translateY(-6px) scale(1.02);
+border-color:#f97316;
+box-shadow:0 10px 25px rgba(249,115,22,0.25);
+color:#facc15;
+}
+
+/* Brand Highlight */
+
+.performance-container strong{
+color:#facc15;
+}
+
+/* Responsive */
+
+@media (max-width:768px){
+
+.performance-container{
+padding:40px 20px;
+}
+
+.performance-container h1{
+font-size:28px;
+}
+
+.performance-container ul{
+grid-template-columns:1fr;
+}
+
+}

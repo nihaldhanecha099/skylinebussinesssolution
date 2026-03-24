@@ -1,0 +1,109 @@
+/* Global Styles */
+.about-page {
+  max-width: 1100px;
+  margin: 80px auto;
+  padding: 60px 40px;
+  font-family: 'Poppins', sans-serif;
+  color: #e2e8f0;
+  background: linear-gradient(135deg,#0f172a,#020617); /* dark theme */
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+}
+
+/* Header */
+.about-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.about-header h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #f1f5f9;
+  position: relative;
+}
+
+/* underline */
+.about-header h1::after{
+  content:"";
+  width:80px;
+  height:4px;
+  background:linear-gradient(90deg,#38bdf8,#0ea5e9);
+  display:block;
+  margin:10px auto;
+  border-radius:4px;
+}
+
+.about-header p {
+  font-size: 1.25rem;
+  color: #94a3b8;
+}
+
+/* Section Styles */
+.about-section {
+  margin-bottom: 50px;
+  background-color: #111827; /* dark card */
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-left: 4px solid #38bdf8;
+}
+
+.about-section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.5);
+}
+
+.about-section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #38bdf8;
+  padding-left: 12px;
+}
+
+.about-section p {
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+  color: #cbd5f5;
+}
+
+/* List Styles */
+.about-section ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.about-section ul li {
+  background-color: #1e293b;
+  padding: 15px 20px;
+  border-radius: 10px;
+  flex: 1 1 45%;
+  font-size: 1rem;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.about-section ul li:hover {
+  background-color: #38bdf8;
+  color: #020617;
+  transform: translateY(-3px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-header h1 {
+    font-size: 2.2rem;
+  }
+
+  .about-header p {
+    font-size: 1rem;
+  }
+
+  .about-section ul li {
+    flex: 1 1 100%;
+  }
+}

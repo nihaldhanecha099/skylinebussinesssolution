@@ -1,0 +1,175 @@
+/* ========================= */
+/* MAIN SECTION */
+/* ========================= */
+.review-section {
+  background: #000;
+  color: #fff;
+  padding: 80px 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ========================= */
+/* TITLE */
+/* ========================= */
+.review-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+}
+
+/* ========================= */
+/* REVIEW ROW */
+/* ========================= */
+.review-row {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+/* ========================= */
+/* CARD */
+/* ========================= */
+.review-card {
+  background: #111;
+  width: 260px;
+  padding: 20px;
+  border-radius: 15px;
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 8px 25px rgba(255,255,255,0.05);
+  transition: 0.4s;
+  position: relative;
+  overflow: hidden;
+}
+
+.review-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 12px 35px rgba(0,255,255,0.25);
+}
+
+/* ========================= */
+/* CLIENT TOP */
+/* ========================= */
+.client-top {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* CLIENT IMAGE */
+.client-img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #00faff;
+}
+
+/* NAME */
+.client-top h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+/* COMPANY */
+.client-top span {
+  font-size: 0.85rem;
+  color: #aaa;
+}
+
+/* STARS */
+.stars {
+  color: gold;
+  margin-top: 5px;
+}
+
+/* REVIEW TEXT */
+.review-text {
+  margin-top: 15px;
+  font-size: 0.9rem;
+  color: #ccc;
+  line-height: 1.4;
+}
+
+/* ========================= */
+/* EXPERIENCE SECTION */
+/* ========================= */
+.experience-section {
+  margin-top: 90px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+
+/* ========================= */
+/* CIRCLE */
+/* ========================= */
+.exp-circle {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: #111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  border: 1px solid rgba(255,255,255,0.1);
+  transition: 0.3s;
+}
+
+.exp-circle:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 30px rgba(0,255,255,0.4);
+}
+
+/* INNER TEXT */
+.inner-text {
+  text-align: center;
+  z-index: 2;
+}
+
+.inner-text h2 {
+  margin: 0;
+  font-size: 2rem;
+  color: #00faff;
+  transition: 0.3s;
+}
+
+.inner-text p {
+  font-size: 0.8rem;
+  color: #bbb;
+  margin-top: 5px;
+}
+
+/* ========================= */
+/* ORBIT ANIMATION */
+/* ========================= */
+.orbit {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 1px dashed rgba(0, 255, 255, 0.3);
+  animation: rotate 10s linear infinite;
+}
+
+@keyframes rotate {
+  0% { transform: rotate(0deg);}
+  100% { transform: rotate(360deg);}
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+@media (max-width: 768px) {
+  .review-card {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .exp-circle {
+    width: 150px;
+    height: 150px;
+  }
+}
