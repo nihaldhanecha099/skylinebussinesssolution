@@ -17,7 +17,7 @@ import client10 from "../Asstets/r9.jpg";
 const ClintReview = () => {
 
   const reviews = [
-    { name:"Rahul Sharma", company:"TechNova Pvt Ltd", img:client1, text:"Skyline Business Solutions created an excellent website for our business. The design and performance are outstanding." },
+    { name:"Rahul Sharma", company:"TechNova Pvt Ltd", img:client1, text:"Skyline Bussiness Solution created an excellent website for our business. The design and performance are outstanding." },
     { name:"Priya Mehta", company:"DigitalWave", img:client2, text:"Their SEO team improved our website ranking within a few months. Highly professional service." },
     { name:"Amit Patel", company:"NextGen Systems", img:client3, text:"The development team delivered a fast and responsive web application that exceeded expectations." },
     { name:"Sarah Johnson", company:"Global Marketing Hub", img:client4, text:"Skyline helped us build a strong online presence with modern design and marketing strategies." },
@@ -85,12 +85,12 @@ const ClintReview = () => {
 
       {/* ✅ SEO META */}
       <Helmet>
-        <title>Client Reviews | Skyline Business Solutions</title>
+        <title>Client Reviews | Skyline Bussiness Solution</title>
         <meta 
           name="description" 
-          content="Read client reviews of Skyline Business Solutions. Trusted by 700+ clients for web development, SEO, and digital marketing services." 
+          content="Read client reviews of Skyline Bussiness Solution at skylinebussinesssolutions.com. Trusted by 700+ clients for web development, SEO, and digital marketing services." 
         />
-        <link rel="canonical" href="https://yourdomain.com/reviews" />
+        <link rel="canonical" href="https://skylinebussinesssolutions.com/reviews" />
       </Helmet>
 
       <h2 className="review-title">Client Reviews</h2>
@@ -102,7 +102,7 @@ const ClintReview = () => {
             <div className="client-top">
               <img 
                 src={review.img} 
-                alt={`${review.name} from ${review.company} review - Skyline Business Solutions`}
+                alt={`${review.name} from ${review.company} review - Skyline Bussiness Solution`}
                 loading="lazy"
                 className="client-img" 
               />

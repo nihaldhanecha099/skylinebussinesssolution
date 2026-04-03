@@ -1,118 +1,132 @@
 import React from 'react';
 import { Helmet } from "react-helmet";
+import { FaFingerprint, FaGlobe, FaShieldAlt, FaLightbulb, FaSignature } from 'react-icons/fa';
 import "./OnlineBranding.css";
 
 const OnlineBranding = () => {
   return (
-    <main className="branding-container">
-
+    <main className="service-page">
+      
       {/* ✅ SEO META */}
       <Helmet>
-        <title>Online Branding Services | Skyline Bussiness Solution</title>
+        <title>Online Branding Services | Skyline Bussiness Solutions</title>
 
         <meta 
           name="description" 
-          content="Build a strong digital identity with Skyline Bussiness Solution. We offer brand strategy, social media branding, and reputation management services." 
+          content="Build a powerful digital identity with Skyline Business Solutions. We specialize in branding, social identity, and online reputation management." 
         />
 
-        <meta 
-          name="keywords" 
-          content="online branding, brand identity, social media branding, digital branding, reputation management, Skyline Bussiness Solution" 
+        {/* ✅ Canonical URL */}
+        <link 
+          rel="canonical" 
+          href="https://skylinebussinesssolutions.com/online-branding" 
         />
-
-        <link rel="canonical" href="https://yourdomain.com/online-branding" />
-
-        {/* Open Graph */}
-        <meta property="og:title" content="Online Branding Services | Skyline Bussiness Solution" />
-        <meta property="og:description" content="Create a powerful online brand identity and grow your business digitally." />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://yourdomain.com/online-branding" />
-
-        {/* Twitter */}
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Online Branding Services | Skyline Bussiness Solution" />
-        <meta name="twitter:description" content="Professional branding services to build trust and grow your online presence." />
       </Helmet>
 
-      {/* HEADER */}
-      <header>
-        <h1>Online Branding Services</h1>
+      {/* HERO */}
+      <header className="service-hero">
+        <div className="service-hero-content">
+          <span className="service-badge">BRAND ARCHITECTURE</span>
 
-        <p>
-          At <strong>Skyline Bussiness Solution</strong>, we help businesses build
-          a powerful online brand that stands out in the digital world.
-          Online branding is more than just a logo — it is about creating
-          a strong identity, building trust, and maintaining a consistent
-          digital presence.
-        </p>
+          <h1 className="service-display">
+            Digital <br />
+            <span className="accent-text">Identity Systems</span>
+          </h1>
+
+          <p className="service-intro">
+            At <strong>Skyline Bussiness Solutions</strong>, we build powerful and 
+            consistent brand identities that turn first impressions into long-term trust and growth.
+          </p>
+        </div>
       </header>
 
-      {/* SERVICES */}
-      <section>
-        <h2>Our Online Branding Services</h2>
+      <div className="service-container">
+        
+        {/* BRAND PILLARS */}
+        <section className="strategy-section">
+          <div className="strategy-card">
+            <div className="strat-icon"><FaFingerprint /></div>
+            <h3>Unique Positioning</h3>
+            <p>Define your brand’s identity and stand out in your industry.</p>
+          </div>
 
-        <ul>
-          <li>Brand Identity Development</li>
-          <li>Social Media Branding</li>
-          <li>Visual Brand Design</li>
-          <li>Brand Strategy & Positioning</li>
-          <li>Website Brand Consistency</li>
-          <li>Digital Reputation Management</li>
-        </ul>
-      </section>
+          <div className="strategy-card">
+            <div className="strat-icon"><FaSignature /></div>
+            <h3>Visual Identity</h3>
+            <p>Logos, typography, and design systems for consistent branding.</p>
+          </div>
 
-      {/* STRATEGY */}
-      <section>
-        <h2>Build a Strong Digital Identity</h2>
+          <div className="strategy-card">
+            <div className="strat-icon"><FaGlobe /></div>
+            <h3>Omnichannel Presence</h3>
+            <p>Maintain a unified brand voice across all digital platforms.</p>
+          </div>
+        </section>
 
-        <p>
-          We create branding strategies that reflect your business values
-          and connect with your audience. Our focus is on consistent
-          messaging, storytelling, and visual identity to make your brand
-          memorable.
-        </p>
-      </section>
+        {/* SERVICES */}
+        <section className="capabilities-grid">
+          <div className="glass-card">
+            <FaLightbulb className="card-icon" />
+            <h3>Brand Strategy</h3>
+            <p>Long-term branding roadmap aligned with your business goals.</p>
+          </div>
 
-      {/* WHY CHOOSE */}
-      <section>
-        <h2>Why Choose Skyline Bussiness Solution?</h2>
+          <div className="glass-card">
+            <FaFingerprint className="card-icon" />
+            <h3>Social Branding</h3>
+            <p>Consistent and premium visuals across social media platforms.</p>
+          </div>
 
-        <ul>
-          <li>Creative and modern branding strategies</li>
-          <li>Consistent brand identity across platforms</li>
-          <li>Professional design and marketing support</li>
-          <li>Brand-focused digital marketing approach</li>
-          <li>Long-term brand growth strategy</li>
-        </ul>
-      </section>
+          <div className="glass-card">
+            <FaShieldAlt className="card-icon" />
+            <h3>Reputation Management</h3>
+            <p>Monitor and improve your brand image across the web.</p>
+          </div>
+        </section>
 
-      {/* CTA */}
-      <section>
-        <h2>Strengthen Your Online Presence</h2>
+        {/* WORKFLOW */}
+        <section className="workflow-section">
+          <div className="section-header">
+            <h2>Our Branding Process</h2>
+            <div className="line"></div>
+          </div>
 
-        <p>
-          A strong online brand helps your business attract more customers,
-          build credibility, and stay ahead of competitors. We help you
-          create a professional and impactful digital identity.
-        </p>
-      </section>
+          <div className="workflow-steps">
+            <div className="step">
+              <span>01</span>
+              <h4>Research</h4>
+              <p>Analyze your market, competitors, and audience.</p>
+            </div>
+
+            <div className="step">
+              <span>02</span>
+              <h4>Strategy</h4>
+              <p>Develop your brand positioning and visual direction.</p>
+            </div>
+
+            <div className="step">
+              <span>03</span>
+              <h4>Execution</h4>
+              <p>Implement branding across all digital touchpoints.</p>
+            </div>
+          </div>
+        </section>
+      </div>
 
       {/* ✅ SCHEMA */}
       <script type="application/ld+json">
         {JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Service",
-          "serviceType": "Online Branding Services",
+          "name": "Online Branding Services",
           "provider": {
             "@type": "Organization",
-            "name": "Skyline Bussiness Solution",
-            "url": "https://yourdomain.com"
+            "name": "Skyline Bussiness Solutions",
+            "url": "https://skylinebussinesssolutions.com"
           },
-          "areaServed": "Worldwide",
-          "description": "Online branding services including brand identity, social media branding, and reputation management."
+          "description": "Professional branding services including identity design, strategy, and reputation management."
         })}
       </script>
-
     </main>
   );
 };

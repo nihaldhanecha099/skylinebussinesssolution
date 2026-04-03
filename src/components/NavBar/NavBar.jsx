@@ -36,11 +36,11 @@ const NavBar = () => {
           <Link 
             to="/" 
             onClick={closeMobileMenu}
-            title="Skyline Business Solutions Home"
+            title="Skyline Bussiness Solution Home"
           >
             <img 
               src={logo} 
-              alt="Skyline Business Solutions Logo - Web Development & Digital Marketing Company"
+              alt="Skyline Bussiness Solution Logo - Web Development & Digital Marketing Company"
               loading="eager"
             />
           </Link>

@@ -1,141 +1,152 @@
-/* Container */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;400;600;800&display=swap');
+
+/* Main Wrapper */
 .social-container {
-  max-width: 1100px;
-  margin: 80px auto;
-  padding: 60px 30px;
-  border-radius: 16px;
-  background: linear-gradient(135deg, #0f172a, #020617);
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
-  font-family: 'Poppins', sans-serif;
-  line-height: 1.7;
-  color: #e2e8f0;
+  max-width: 1300px; /* Wider to match the SEO page layout */
+  margin: 0 auto;
+  padding: 120px 5% 80px;
+  background-color: #050505; /* Matches your site's true black */
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: #fff;
+  line-height: 1.8;
   position: relative;
   overflow: hidden;
 }
 
-/* Glow effect */
+/* Matching the Radial Glow from your SEO/Performance pages */
 .social-container::before {
   content: "";
   position: absolute;
-  width: 350px;
-  height: 350px;
-  background: rgba(56, 189, 248, 0.15);
-  border-radius: 50%;
-  top: -100px;
-  right: -100px;
-  filter: blur(80px);
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  height: 600px;
+  background: radial-gradient(circle at 50% 0%, rgba(0, 212, 255, 0.1) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
 }
 
-/* Heading */
+/* Header Styling - Matching "Organic Growth Engineering" */
 .social-container h1 {
-  font-size: 2.6rem;
-  margin-bottom: 20px;
+  font-size: clamp(3rem, 7vw, 5.5rem);
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: -3px;
   text-align: center;
-  color: #f1f5f9;
+  margin-bottom: 40px;
+  color: #fff;
+  position: relative;
+  z-index: 1;
 }
 
-/* Paragraph */
-.social-container p {
-  font-size: 1.05rem;
-  color: #cbd5f5;
-  margin-bottom: 25px;
-  text-align: center;
+.social-container h1 strong {
+    font-weight: 200;
+    color: rgba(255, 255, 255, 0.3); /* The "faded" accent look */
 }
 
-/* Section Titles */
+/* Intro Paragraph */
+.social-container > p {
+  font-size: 1.15rem;
+  color: rgba(255, 255, 255, 0.5);
+  max-width: 800px;
+  margin: 0 auto 80px;
+  text-align: center;
+  border-left: 2px solid #00d4ff;
+  padding-left: 30px;
+  line-height: 1.8;
+}
+
+/* Sections as Glass Cards */
+.social-container section {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 24px;
+  padding: 50px 40px;
+  margin-bottom: 40px;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  position: relative;
+  z-index: 1;
+}
+
+.social-container section:hover {
+  transform: translateY(-10px);
+  border-color: #00d4ff;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+/* Section Subheadings */
 .social-container h2 {
-  font-size: 1.7rem;
-  margin: 40px 0 15px;
-  color: #f8fafc;
-  border-left: 5px solid #38bdf8;
-  padding-left: 12px;
+  font-size: 0.8rem;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: #00d4ff;
+  margin-bottom: 30px;
+  font-weight: 800;
 }
 
-/* Lists */
+/* Grid for lists (if you want columns) */
 .social-container ul {
-  padding-left: 20px;
-  margin-bottom: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  list-style: none;
+  padding: 0;
 }
 
 .social-container ul li {
-  margin-bottom: 10px;
   font-size: 1rem;
-  color: #cbd5e1;
-  position: relative;
-  padding-left: 20px;
+  color: rgba(255, 255, 255, 0.7);
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
 }
 
-/* Custom bullet */
 .social-container ul li::before {
-  content: "✔";
-  position: absolute;
-  left: 0;
-  color: #38bdf8;
-  font-size: 0.9rem;
+  content: "→";
+  color: #00d4ff;
+  margin-right: 15px;
+  font-weight: bold;
 }
 
-/* Sections */
-.social-container section {
-  margin-bottom: 20px;
-  padding: 10px 5px;
-  border-radius: 10px;
-  transition: 0.3s ease;
-}
-
-/* Hover effect */
-.social-container section:hover {
-  background: rgba(255, 255, 255, 0.03);
-  transform: translateY(-4px);
-}
-
-/* CTA Section */
-.social-container section:last-child {
-  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
-  color: #020617;
-  padding: 30px;
-  border-radius: 12px;
+/* CTA Section (Customized for the dark theme) */
+.social-container section:last-of-type {
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.1), transparent);
   text-align: center;
+  border: 1px solid #00d4ff;
+  margin-top: 60px;
 }
 
-.social-container section:last-child h2 {
-  border: none;
-  padding: 0;
-  color: #020617;
+.social-container section:last-of-type h2 {
+  font-size: 2rem;
+  color: #fff;
+  text-transform: none;
+  letter-spacing: normal;
 }
 
-.social-container section:last-child p {
-  color: #0f172a;
-}
-
-/* CTA Button */
+/* Modern Button Styling */
 .cta-btn {
-  margin-top: 15px;
-  padding: 12px 28px;
+  margin-top: 25px;
+  padding: 18px 45px;
+  background: #00d4ff;
+  color: #000;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border-radius: 50px;
   border: none;
-  background: #020617;
-  color: #38bdf8;
-  font-weight: 600;
-  border-radius: 30px;
   cursor: pointer;
   transition: 0.3s;
 }
 
 .cta-btn:hover {
-  background: #0f172a;
-  color: #7dd3fc;
+  transform: scale(1.05);
+  box-shadow: 0 0 30px rgba(0, 212, 255, 0.4);
+  background: #fff;
 }
 
 /* Responsive */
 @media (max-width: 768px) {
-  .social-container {
-    padding: 40px 20px;
-  }
-
-  .social-container h1 {
-    font-size: 2rem;
-  }
-
-  .social-container h2 {
-    font-size: 1.4rem;
-  }
+  .social-container h1 { font-size: 3rem; }
+  .social-container section { padding: 30px 20px; }
+  .social-container ul { grid-template-columns: 1fr; }
 }

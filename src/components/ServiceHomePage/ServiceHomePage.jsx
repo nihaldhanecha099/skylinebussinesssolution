@@ -15,15 +15,17 @@ import seoImg from "../../Asstets/seoImg.png";
 import socialMediaImg from "../../Asstets/socialMediaImg.png";
 import videoEditingImg from "../../Asstets/videoEditing.png";
 
+const DOMAIN = "https://skylinebussiness.com"; // ✅ CHANGE IF NEEDED
+
 const services = [
   { title: "App Software", category: "Development", image: appSoftwareImg, path: "/app-software" },
   { title: "Content Writing", category: "Marketing", image: contentWritingImg, path: "/content-writing" },
   { title: "Influencer Marketing", category: "Social Growth", image: influencerMarketingImg, path: "/influencer-marketing" },
   { title: "Online Branding", category: "Branding", image: onlineBrandingImg, path: "/online-branding" },
   { title: "Performance Marketing", category: "Ads & ROI", image: performanceMarketingImg, path: "/performance-marketing" },
-  { title: "Product Photography", category: "Photography", image: productShootImg, path: "/product-photography" }, // ✅ fixed
-  { title: "SEO Services", category: "Search Engine", image: seoImg, path: "/seo-services" }, // ✅ fixed
-  { title: "Social Media Management", category: "Engagement", image: socialMediaImg, path: "/social-media-management" }, // ✅ fixed
+  { title: "Product Photography", category: "Photography", image: productShootImg, path: "/product-photography" },
+  { title: "SEO Services", category: "Search Engine", image: seoImg, path: "/seo-services" },
+  { title: "Social Media Management", category: "Engagement", image: socialMediaImg, path: "/social-media-management" },
   { title: "Video Editing", category: "Production", image: videoEditingImg, path: "/video-editing" },
 ];
 
@@ -37,12 +39,22 @@ const ServiceHomePage = () => {
       <Helmet>
         <title>Our Services | Skyline Bussiness Solutions</title>
 
-        <meta 
-          name="description" 
-          content="Explore our digital services including SEO, social media management, app development, influencer marketing, and more." 
+        <meta
+          name="description"
+          content="Explore professional digital services including SEO, app development, social media management, influencer marketing, and more by Skyline Bussiness Solutions."
         />
 
-        <link rel="canonical" href="https://yourdomain.com/services" />
+        {/* ✅ Canonical URL */}
+        <link rel="canonical" href={`${DOMAIN}/services`} />
+
+        {/* ✅ Open Graph (for social sharing) */}
+        <meta property="og:title" content="Our Services | Skyline Bussiness Solutions" />
+        <meta
+          property="og:description"
+          content="High-quality digital services to grow your business faster — SEO, development, marketing & more."
+        />
+        <meta property="og:url" content={`${DOMAIN}/services`} />
+        <meta property="og:type" content="website" />
       </Helmet>
 
       {/* TITLE */}
@@ -81,6 +93,8 @@ const ServiceHomePage = () => {
             className="service-card"
             key={index}
             onClick={() => navigate(service.path)}
+            role="button"
+            tabIndex={0}
 
             variants={{
               hidden: { opacity: 0, y: 40, scale: 0.95 },
@@ -88,10 +102,11 @@ const ServiceHomePage = () => {
             }}
             transition={{ duration: 0.4 }}
           >
-            {/* ✅ SEO ALT TAG */}
-            <img 
-              src={service.image} 
-              alt={`${service.title} services by Skyline Business Solutions`} 
+            {/* ✅ IMAGE SEO */}
+            <img
+              src={service.image}
+              alt={`${service.title} services by Skyline Bussiness Solutions`}
+              loading="lazy"
             />
 
             <div className="service-info">

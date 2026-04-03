@@ -1,3 +1,8 @@
+# robots.txt for Skyline Business Solutions
 # https://www.robotstxt.org/robotstxt.html
+
 User-agent: *
 Disallow:
+
+# Sitemap location (optional but recommended)
+Sitemap: https://www.skylinebussinesssolutions.com/sitemap.xml

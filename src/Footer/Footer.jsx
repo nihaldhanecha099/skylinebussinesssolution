@@ -2,113 +2,121 @@ import React from "react";
 import { Link } from "react-router-dom";
 import "./Footer.css";
 
+const DOMAIN = "https://skylinebussiness.com"; // ✅ change if needed
+
 const Footer = () => {
   return (
     <footer className="footer">
       <div className="footer-container">
 
-        {/* Company Info */}
-        <section className="footer-section">
+        {/* 1. COMPANY INFO */}
+        <section className="footer-section brand-info">
           <h2>Skyline Bussiness Solutions</h2>
+
           <p>
-            Professional IT services including web development, SEO, digital marketing,
-            branding, and software solutions to help businesses grow online.
+            Innovating the Digital Frontier. We engineer scalable systems for 
+            modern enterprises with global standards.
           </p>
+
+          <div className="footer-status">
+            <span className="dot"></span> SYSTEM ACTIVE
+          </div>
+
+          {/* ✅ Quick WhatsApp CTA */}
+          <a
+            href="https://wa.me/919630085601?text=Hello%20Skyline%20Business%20Solutions"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="footer-whatsapp"
+          >
+            Chat on WhatsApp →
+          </a>
         </section>
 
-        {/* Quick Links */}
-        <nav className="footer-section" aria-label="Quick Links">
-          <h3>Quick Links</h3>
+        {/* 2. QUICK LINKS */}
+        <nav className="footer-section" aria-label="Footer Navigation">
+          <h3>Expertise</h3>
           <ul>
-            <li><Link to="/">Home</Link></li>
-            <li><Link to="/about">About</Link></li>
-            <li><Link to="/projects">Projects</Link></li>
-            <li><Link to="/blog">Blog</Link></li>
-            <li><Link to="/contact">Contact</Link></li>
-          </ul>
-        </nav>
-
-        {/* Services */}
-        <nav className="footer-section" aria-label="Our Services">
-          <h3>Services</h3>
-          <ul>
-            <li><Link to="/seo-services">SEO</Link></li>
-            <li><Link to="/social-media-management">Social Media Marketing</Link></li>
-            <li><Link to="/content-writing">Content Writing</Link></li>
-            <li><Link to="/video-editing">Video Editing</Link></li>
-            <li><Link to="/online-branding">Online Branding</Link></li>
-            <li><Link to="/performance-marketing">Performance Marketing</Link></li>
+            <li><Link to="/seo-services">SEO & Marketing</Link></li>
+            <li><Link to="/online-branding">Branding</Link></li>
+            <li><Link to="/video-editing">Content Creation</Link></li>
             <li><Link to="/product-photography">Product Shoot</Link></li>
           </ul>
         </nav>
 
-        {/* Contact Info */}
+        {/* 3. CONTACT */}
         <section className="footer-section">
-          <h3>Contact Us</h3>
+          <h3>Contact</h3>
+
           <address>
-            <p><strong>Phone:</strong> <a href="tel:+919630085601">+91 96300 85601</a></p>
-            <p><strong>Email:</strong> <a href="mailto:skylinebussinesssolutions@gmail.com">skylinebussinesssolutions@gmail.com</a></p>
             <p>
-              <strong>Address:</strong><br />
-              Livewire Building, 2nd Floor<br />
-              Near Bharat Petroleum<br />
-              Bombay Hospital Area
+              <strong>P:</strong>{" "}
+              <a href="tel:+919630085601">+91 96300 85601</a>
             </p>
+
+            <p>
+              <strong>E:</strong>{" "}
+              <a href="mailto:skylinebussinesssolutions@gmail.com">
+                skylinebussinesssolutions@gmail.com
+              </a>
+            </p>
+
+            <p className="address-text">
+              Livewire Building, 2nd Floor,<br />
+              Near Bharat Petroleum,<br />
+              Bombay Hospital Area, Indore
+            </p>
+
+            {/* ✅ Open in Google Maps */}
+            <a
+              href="https://maps.google.com/?q=22.7638972,75.9055063"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="map-link"
+            >
+              View on Map →
+            </a>
           </address>
         </section>
 
-        {/* Social Media Links */}
-        <section className="footer-section">
-          <h3>Follow Us</h3>
-          <ul className="social-links">
-            <li>
-              <a
-                href="https://www.facebook.com/profile.php?id=61587286806207"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Visit our Facebook page"
-              >
-                Facebook
-              </a>
-            </li>
-            <li>
-              <a
-                href="https://www.instagram.com/skylinebussinesssolutions?igsh=MWwzNHFvMGI3Z2ptZA%3D%3D&utm_source=qr"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Visit our Instagram page"
-              >
-                Instagram
-              </a>
-            </li>
-            <li>
-              <a
-                href="https://twitter.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Visit our Twitter page"
-              >
-                Twitter
-              </a>
-            </li>
-            <li>
-              <a
-                href="https://x.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Visit our X page"
-              >
-                X
-              </a>
-            </li>
-          </ul>
+        {/* 4. MAP */}
+        <section className="footer-section map-section">
+          <h3>Location</h3>
+
+          <div className="map-wrapper">
+            <iframe
+              title="Skyline Bussiness Solutions Location"
+              src="https://www.google.com/maps?q=22.7638972,75.9055063&z=15&output=embed"
+              width="100%"
+              height="150"
+              style={{ border: 0 }}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
         </section>
 
       </div>
 
-      {/* Bottom */}
+      {/* BOTTOM */}
       <div className="footer-bottom">
-        <p>© 2026 Skyline Business Solutions. All Rights Reserved.</p>
+        <p>
+          © 2026 Skyline Bussiness Solutions · All Rights Reserved ·{" "}
+          <a href={`${DOMAIN}/privacy-policy`}>Privacy Policy</a>
+        </p>
+
+        {/* SOCIAL LINKS */}
+        <div className="footer-socials">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+            Instagram
+          </a>
+          <a href="https://www.instagram.com/skylinebussinesssolutions/" target="_blank" rel="noopener noreferrer">
+            LinkedIn
+          </a>
+          <a href="https://x.com/i/flow/login?redirect_after_login=%2Fhome" target="_blank" rel="noopener noreferrer">
+            X
+          </a>
+        </div>
       </div>
     </footer>
   );

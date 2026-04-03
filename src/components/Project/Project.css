@@ -1,60 +1,62 @@
-/* SECTION HEIGHT (IMPORTANT) */
-.horizontal-section{
-  height:300vh; /* gives scroll space */
-  background:#020617;
-  color:#fff;
-  position:relative;
+/* The container that defines the total scroll length */
+.horizontal-section {
+  position: relative;
+  height: 500vh; /* Adjust this to control scroll speed (higher = slower) */
+  background-color: #0b0b0b;
 }
 
-/* HEADING */
-.project-heading{
-  position:sticky;
-  padding-top: 50px;
-  top:20px;
-  text-align:center;
-  font-size:40px;
-  z-index:10;
+/* The sticky wrapper that stays in the viewport */
+.horizontal-sticky {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden; /* Hide the track overflow */
+  display: flex;
+  align-items: center;
 }
 
-/* STICKY WRAPPER */
-.horizontal-sticky{
-  position:sticky;
-  top:100px;
-  overflow:hidden;
+/* The long row of projects */
+.scroll-track {
+  display: flex;
+  padding: 0 5vw;
+  will-change: transform; /* Performance optimization */
+  transition: transform 0.1s ease-out; /* Smooths out jittery mouse wheels */
 }
 
-/* TRACK */
-.scroll-track{
-  display:flex;
-  gap:40px;
-  padding:100px;
-  will-change: transform;
+/* Individual project cards */
+.horizontal-card {
+  flex-shrink: 0;
+  width: 80vw;
+  margin-right: 5vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
-/* CARD */
-.horizontal-card{
-  min-width:300px;
-  height:400px;
-  background:#111;
-  border-radius:16px;
-  overflow:hidden;
-  flex-shrink:0;
-  transition:0.3s;
+.horizontal-card img {
+  width: 100%;
+  height: 60vh;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
 }
 
-/* IMAGE */
-.horizontal-card img{
-  width:100%;
-  height:70%;
-  object-fit:cover;
+.horizontal-card h2 {
+  color: #fff;
+  margin-top: 1.5rem;
+  font-size: clamp(1.5rem, 4vw, 3rem);
 }
 
-/* TITLE */
-.horizontal-card h2{
-  padding:15px;
-}
-
-/* HOVER */
-.horizontal-card:hover{
-  transform:scale(1.05);
+/* Heading styling */
+.project-heading {
+  position: absolute;
+  top: 5vh;
+  left: 5vw;
+  z-index: 10;
+  color: #fff;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  opacity: 0.6;
 }

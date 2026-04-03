@@ -1,94 +1,98 @@
 import React from 'react';
 import { Helmet } from "react-helmet";
-import "./AppSoftware.css";
+import { FaCode, FaMobileAlt, FaCloud, FaShieldAlt } from 'react-icons/fa';
+import './AppSoftware.css';
 
 const AppSoftware = () => {
   return (
-    <main className="appsoftware-container">
-
-      {/* ✅ SEO META */}
+    <main className="service-page">
       <Helmet>
-        <title>Application Software Development | Skyline Bussiness Solution</title>
-
-        <meta 
-          name="description" 
-          content="Skyline Bussiness Solution offers custom application software development including web apps, mobile apps, CRM, ERP, and cloud solutions to grow your business." 
-        />
-
-        <meta 
-          name="keywords" 
-          content="application software development, web app development, mobile app development, CRM ERP software, cloud applications, Skyline Bussiness Solution" 
-        />
-
-        <link rel="canonical" href="https://yourdomain.com/app-software" />
+        <title>App & Software Engineering | Skyline Bussiness Solution</title>
+        <meta name="description" content="Custom enterprise software, mobile apps, and cloud-native solutions engineered by Skyline Bussiness Solution at skylinebussinesssolutions.com." />
+        <link rel="canonical" href="https://skylinebussinesssolutions.com/app-software" />
       </Helmet>
 
-      {/* HEADER */}
-      <header>
-        <h1>Application Software Development Services</h1>
-
-        <p>
-          At <strong>Skyline Bussiness Solution</strong>, we provide powerful and
-          scalable application software development services that help businesses
-          improve productivity, automate processes, and grow faster in the
-          digital world.
-        </p>
+      {/* 1. SECTION HERO */}
+      <header className="service-hero">
+        <div className="service-hero-content">
+          <span className="service-badge">CORE CAPABILITIES</span>
+          <h1 className="service-display">
+            Application <br />
+            <span className="accent-text">Software Engineering</span>
+          </h1>
+          <p className="service-intro">
+            At <strong>Skyline Bussiness Solution</strong>, we architect scalable digital 
+            ecosystems that automate complexity and drive enterprise velocity.
+          </p>
+        </div>
       </header>
 
-      {/* SERVICES */}
-      <section>
-        <h2>Our Application Development Services</h2>
+      <div className="service-container">
+        {/* 2. FEATURE GRID */}
+        <section className="capabilities-grid">
+          <div className="glass-card">
+            <FaCode className="card-icon" />
+            <h3>Custom Enterprise Software</h3>
+            <p>Bespoke solutions tailored to your unique operational workflows and business logic.</p>
+          </div>
 
-        <ul>
-          <li>Custom Business Software Development</li>
-          <li>Web Application Development</li>
-          <li>Mobile Application Development</li>
-          <li>CRM & ERP Software Solutions</li>
-          <li>Cloud-Based Applications</li>
-          <li>Software Maintenance & Support</li>
-        </ul>
-      </section>
+          <div className="glass-card">
+            <FaMobileAlt className="card-icon" />
+            <h3>Mobile & Web Apps</h3>
+            <p>High-performance cross-platform applications with seamless user experiences.</p>
+          </div>
 
-      {/* WHY CHOOSE US */}
-      <section>
-        <h2>Why Choose Skyline Bussiness Solution?</h2>
+          <div className="glass-card">
+            <FaCloud className="card-icon" />
+            <h3>Cloud-Based CRM & ERP</h3>
+            <p>Centralized management systems designed for global accessibility and data integrity.</p>
+          </div>
 
-        <ul>
-          <li>Experienced development team</li>
-          <li>Modern technologies and frameworks</li>
-          <li>Secure and scalable solutions</li>
-          <li>Affordable development packages</li>
-          <li>Ongoing support and maintenance</li>
-        </ul>
-      </section>
+          <div className="glass-card">
+            <FaShieldAlt className="card-icon" />
+            <h3>Security & Maintenance</h3>
+            <p>Proactive monitoring and hardened security protocols to protect your digital assets.</p>
+          </div>
+        </section>
 
-      {/* CTA */}
-      <section>
-        <h2>Grow Your Business with Smart Software</h2>
+        {/* 3. WHY CHOOSE US */}
+        <section className="why-section">
+          <div className="why-header">
+            <h2>Why Skyline Bussiness Solution?</h2>
+            <div className="line"></div>
+          </div>
+          
+          <div className="why-grid">
+            <div className="why-item">
+              <h4>Modern Stack</h4>
+              <p>We leverage React, Node.js, and Cloud-native architectures.</p>
+            </div>
+            <div className="why-item">
+              <h4>Scalability First</h4>
+              <p>Our codebases are built to grow from 100 to 1,000,000 users.</p>
+            </div>
+            <div className="why-item">
+              <h4>Global Support</h4>
+              <p>24/7 technical oversight for mission-critical applications.</p>
+            </div>
+          </div>
+        </section>
+      </div>
 
-        <p>
-          Our goal is to build innovative and efficient software solutions that
-          help businesses streamline operations, improve customer experiences,
-          and achieve long-term success.
-        </p>
-      </section>
-
-      {/* ✅ SCHEMA */}
+      {/* SCHEMA */}
       <script type="application/ld+json">
         {JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Service",
-          "serviceType": "Application Software Development",
+          "name": "App & Software Development",
           "provider": {
             "@type": "Organization",
             "name": "Skyline Bussiness Solution",
-            "url": "https://yourdomain.com"
+            "url": "https://skylinebussinesssolutions.com"
           },
-          "areaServed": "Worldwide",
-          "description": "Custom application software development services including web apps, mobile apps, CRM, ERP, and cloud solutions."
+          "description": "High-end enterprise software development including CRM, ERP, and Mobile Applications."
         })}
       </script>
-
     </main>
   );
 };

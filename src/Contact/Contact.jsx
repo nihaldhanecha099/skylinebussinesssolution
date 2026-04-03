@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { FaUser, FaEnvelope, FaPhone, FaComment, FaWhatsapp } from "react-icons/fa";
+import { FaUser, FaEnvelope, FaPhone, FaComment, FaWhatsapp, FaMapMarkerAlt } from "react-icons/fa";
 import { Helmet } from "react-helmet";
 import "./Contact.css";
 
@@ -10,7 +10,6 @@ const Contact = () => {
   const handleSubmit = (e) => {
     e.preventDefault();
     setSubmitting(true);
-
     const formData = new FormData(e.target);
 
     fetch("https://formspree.io/f/xkoqqrnk", {
@@ -20,113 +19,85 @@ const Contact = () => {
     })
       .then((response) => {
         if (response.ok) {
-          setStatus("✅ Message sent successfully!");
+          setStatus("✅ Message received. We'll contact you shortly.");
           e.target.reset();
-          setTimeout(() => setStatus(""), 5000); // auto-clear status
+          setTimeout(() => setStatus(""), 5000);
         } else {
-          response.json().then((data) => {
-            setStatus(
-              data?.errors
-                ? data.errors.map((err) => err.message).join(", ")
-                : "❌ Failed to send message."
-            );
-          });
+          setStatus("❌ Error sending message.");
         }
       })
-      .catch(() => {
-        setStatus("❌ Failed to send message. Try again later.");
-      })
+      .catch(() => setStatus("❌ Connection error."))
       .finally(() => setSubmitting(false));
   };
 
   return (
-    <main className="contact-wrapper">
-      {/* SEO Meta Tags */}
+    <main className="contact-page-root">
       <Helmet>
-        <title>Contact Us | Skyline Bussiness Solutions</title>
-        <meta
-          name="description"
-          content="Get in touch with Skyline Bussiness Solutions. Fill out the contact form or chat with us on WhatsApp for quick assistance."
-        />
-        <meta name="robots" content="index, follow" />
+        <title>Connect | Skyline Bussiness Solutions</title>
+        <meta name="description" content="Reach out to the Skyline Bussiness Solutions engineering team for digital transformation and growth." />
       </Helmet>
 
-      {/* LEFT FORM */}
-      <section className="contact-form-container dark-theme">
-        <h1>Contact Us</h1>
-        <p>We'd love to hear from you. Fill out the form or reach us via WhatsApp.</p>
-
-        <form onSubmit={handleSubmit} className="contact-form" aria-label="Contact Form">
-          <div className="input-group">
-            <FaUser className="icon" />
-            <input
-              type="text"
-              name="name"
-              placeholder="Your Name"
-              required
-              aria-label="Your Name"
-            />
+      <div className="contact-grid">
+        {/* LEFT: Info Panel */}
+        <aside className="contact-info-panel">
+          <span className="contact-badge">GET IN TOUCH</span>
+          <h1 className="contact-title">Let's build <br/><span>something great.</span></h1>
+          
+          <div className="info-cards">
+            <div className="info-item">
+              <FaMapMarkerAlt className="info-icon" />
+              <div>
+                <h4>Visit Our Studio</h4>
+                <p>Livewire Building, 2nd Floor, Bombay Hospital Area, Indore</p>
+              </div>
+            </div>
+            
+            <div className="info-item">
+              <FaWhatsapp className="info-icon" />
+              <div>
+                <h4>Instant Support</h4>
+                <p>+91 96300 85601</p>
+                <a href="https://wa.me/919630085601" className="chat-link">Start Chat —</a>
+              </div>
+            </div>
           </div>
+        </aside>
 
-          <div className="input-group">
-            <FaEnvelope className="icon" />
-            <input
-              type="email"
-              name="email"
-              placeholder="Your Email"
-              required
-              aria-label="Your Email"
-            />
+        {/* RIGHT: Form Panel */}
+        <section className="contact-form-panel">
+          <div className="glass-form-card">
+            <form onSubmit={handleSubmit} className="pro-form">
+              <div className="field-row">
+                <div className="input-box">
+                  <label>Full Name</label>
+                  <input type="text" name="name" placeholder="John Doe" required />
+                </div>
+              </div>
+
+              <div className="field-row split">
+                <div className="input-box">
+                  <label>Email Address</label>
+                  <input type="email" name="email" placeholder="john@example.com" required />
+                </div>
+                <div className="input-box">
+                  <label>Phone Number</label>
+                  <input type="tel" name="phone" placeholder="+91 00000 00000" required />
+                </div>
+              </div>
+
+              <div className="input-box">
+                <label>Message</label>
+                <textarea name="message" placeholder="Tell us about your project..." required></textarea>
+              </div>
+
+              <button type="submit" className="pro-submit-btn" disabled={submitting}>
+                {submitting ? "Processing..." : "Submit Inquiry"}
+              </button>
+            </form>
+            {status && <p className="status-toast">{status}</p>}
           </div>
-
-          <div className="input-group">
-            <FaPhone className="icon" />
-            <input
-              type="tel"
-              name="phone"
-              placeholder="Your Contact Number"
-              required
-              pattern="^\+?\d{10,13}$"
-              aria-label="Your Phone Number"
-            />
-          </div>
-
-          <div className="input-group">
-            <FaComment className="icon" />
-            <textarea
-              name="message"
-              placeholder="Your Message"
-              required
-              aria-label="Your Message"
-            ></textarea>
-          </div>
-
-          <button type="submit" className="submit-btn" disabled={submitting}>
-            {submitting ? "Sending..." : "Send Message"}
-          </button>
-        </form>
-
-        {status && (
-          <p className="status-message" aria-live="polite">
-            {status}
-          </p>
-        )}
-      </section>
-
-      {/* RIGHT WHATSAPP BOX */}
-      <aside className="whatsapp-box">
-        <FaWhatsapp className="whatsapp-icon" />
-        <h2>Chat on WhatsApp</h2>
-        <p>+91 96300 85601</p>
-        <a
-          href="https://wa.me/919630085601"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="whatsapp-btn"
-        >
-          Start Chat
-        </a>
-      </aside>
+        </section>
+      </div>
     </main>
   );
 };

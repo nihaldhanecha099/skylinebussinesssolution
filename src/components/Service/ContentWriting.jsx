@@ -1,119 +1,140 @@
 import React from 'react';
 import { Helmet } from "react-helmet";
+import { FaPenNib, FaSearchDollar, FaLayerGroup, FaChartLine, FaCheckCircle } from 'react-icons/fa';
 import "./ContentWriting.css";
 
 const ContentWriting = () => {
   return (
-    <main className="content-container">
-
-      {/* ✅ SEO META */}
+    <main className="service-page">
       <Helmet>
-        <title>SEO Content Writing Services | Skyline Bussiness Solution</title>
+        {/* ✅ TITLE */}
+        <title>SEO Content Writing Services | Skyline Bussiness Solutions</title>
 
+        {/* ✅ META */}
         <meta 
           name="description" 
-          content="Skyline Bussiness Solution provides professional SEO content writing services including blogs, website content, product descriptions, and marketing articles to boost your Google rankings." 
+          content="High-authority SEO content writing services by Skyline Bussiness Solutions. We create blogs, landing pages, and content that ranks on Google and converts users." 
         />
 
-        <meta 
-          name="keywords" 
-          content="SEO content writing, blog writing services, website content writing, SEO articles, content marketing, Skyline Bussiness Solution" 
-        />
+        {/* ✅ CANONICAL */}
+        <link rel="canonical" href="https://skylinebussinesssolutions.com/content-writing" />
 
-        <link rel="canonical" href="https://yourdomain.com/content-writing" />
-
-        {/* Open Graph */}
-        <meta property="og:title" content="SEO Content Writing Services | Skyline Bussiness Solution" />
-        <meta property="og:description" content="Boost your rankings with expert SEO content writing services from Skyline Bussiness Solution." />
+        {/* ✅ OPEN GRAPH */}
+        <meta property="og:title" content="SEO Content Writing | Skyline Bussiness Solutions" />
+        <meta property="og:description" content="SEO blogs, conversion copy, and technical writing services." />
+        <meta property="og:url" content="https://skylinebussinesssolutions.com/content-writing" />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://yourdomain.com/content-writing" />
-
-        {/* Twitter */}
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="SEO Content Writing Services | Skyline Bussiness Solution" />
-        <meta name="twitter:description" content="Professional SEO content writing services to grow your business online." />
       </Helmet>
 
-      {/* HEADER */}
-      <header>
-        <h1>SEO Content Writing Services</h1>
+      {/* HERO */}
+      <header className="service-hero">
+        <div className="service-hero-content">
+          <span className="service-badge">AUTHORITY & RANKING</span>
 
-        <p>
-          At <strong>Skyline Bussiness Solution</strong>, we provide professional
-          SEO content writing services designed to improve your website’s
-          visibility on search engines and attract the right audience. Our
-          content is not only engaging but also optimized with the right
-          keywords, structure, and strategy to help your business rank higher
-          on Google.
-        </p>
+          <h1 className="service-display">
+            Strategic <br />
+            <span className="accent-text">Content Writing</span>
+          </h1>
+
+          <p className="service-intro">
+            At <strong>Skyline Business Solutions</strong>, we don’t just write words — 
+            we engineer <strong>SEO-optimized content</strong> that ranks on Google 
+            and drives real business growth.
+          </p>
+        </div>
       </header>
 
-      {/* SERVICES */}
-      <section>
-        <h2>Our Content Writing Services</h2>
+      <div className="service-container">
+        
+        {/* STRATEGY */}
+        <section className="strategy-section">
+          <div className="strategy-card">
+            <div className="strat-icon"><FaSearchDollar /></div>
+            <h3>Intent Research</h3>
+            <p>We target high-converting keywords based on real user intent.</p>
+          </div>
 
-        <ul>
-          <li>Website Content Writing</li>
-          <li>SEO Blog Writing</li>
-          <li>Product & Service Descriptions</li>
-          <li>Landing Page Content</li>
-          <li>Social Media Content</li>
-          <li>Business & Marketing Articles</li>
-        </ul>
-      </section>
+          <div className="strategy-card">
+            <div className="strat-icon"><FaLayerGroup /></div>
+            <h3>SEO Structure</h3>
+            <p>Optimized headings, LSI keywords, and semantic structure.</p>
+          </div>
 
-      {/* STRATEGY */}
-      <section>
-        <h2>SEO-Focused Content Strategy</h2>
+          <div className="strategy-card">
+            <div className="strat-icon"><FaPenNib /></div>
+            <h3>Brand Voice</h3>
+            <p>Content aligned with your industry tone and audience.</p>
+          </div>
+        </section>
 
-        <p>
-          Our SEO experts research high-performing keywords and create
-          optimized content that aligns with your business goals. We focus on
-          proper keyword placement, meta optimization, readability, and
-          user intent to ensure your content performs well in search results.
-        </p>
-      </section>
+        {/* SERVICES */}
+        <section className="capabilities-grid">
 
-      {/* WHY CHOOSE US */}
-      <section>
-        <h2>Why Choose Our Content Writing?</h2>
+          <div className="glass-card">
+            <FaChartLine className="card-icon" />
+            <h3>SEO Blogs</h3>
+            <p>Long-form articles designed to rank and build authority.</p>
+          </div>
 
-        <ul>
-          <li>SEO-optimized and keyword-rich content</li>
-          <li>Unique and plagiarism-free writing</li>
-          <li>Engaging and user-friendly content</li>
-          <li>Content tailored for your target audience</li>
-          <li>Improved search engine rankings</li>
-        </ul>
-      </section>
+          <div className="glass-card">
+            <FaCheckCircle className="card-icon" />
+            <h3>Conversion Copy</h3>
+            <p>Landing page content that increases leads and sales.</p>
+          </div>
 
-      {/* CTA */}
-      <section>
-        <h2>Grow Your Online Presence</h2>
+          <div className="glass-card">
+            <FaPenNib className="card-icon" />
+            <h3>Technical Writing</h3>
+            <p>Clear and SEO-friendly documentation & whitepapers.</p>
+          </div>
 
-        <p>
-          Quality content is the backbone of successful digital marketing.
-          With our SEO content writing services, your business can attract
-          more visitors, generate leads, and build strong online authority.
-        </p>
-      </section>
+        </section>
+
+        {/* WORKFLOW */}
+        <section className="workflow-section">
+          <div className="section-header">
+            <h2>Our Editorial Process</h2>
+            <div className="line"></div>
+          </div>
+
+          <div className="workflow-steps">
+            <div className="step">
+              <span>01</span>
+              <h4>Audit</h4>
+              <p>We analyze your existing content gaps.</p>
+            </div>
+
+            <div className="step">
+              <span>02</span>
+              <h4>Create</h4>
+              <p>We write high-quality, plagiarism-free content.</p>
+            </div>
+
+            <div className="step">
+              <span>03</span>
+              <h4>Optimize</h4>
+              <p>We optimize for SEO, readability, and conversions.</p>
+            </div>
+          </div>
+        </section>
+
+      </div>
 
       {/* ✅ SCHEMA */}
       <script type="application/ld+json">
         {JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Service",
-          "serviceType": "SEO Content Writing",
+          "name": "SEO Content Writing Services",
           "provider": {
             "@type": "Organization",
-            "name": "Skyline Bussiness Solution",
-            "url": "https://yourdomain.com"
+            "name": "Skyline Bussiness Solutions",
+            "url": "https://skylinebussinesssolutions.com"
           },
           "areaServed": "Worldwide",
-          "description": "Professional SEO content writing services including blogs, website content, product descriptions, and marketing articles."
+          "description": "SEO blog writing, landing pages, and content marketing services."
         })}
       </script>
-
     </main>
   );
 };

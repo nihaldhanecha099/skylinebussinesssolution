@@ -1,121 +1,129 @@
 import React from 'react';
 import { Helmet } from "react-helmet";
+import { FaSearchPlus, FaCogs, FaLink, FaMapMarkedAlt, FaChartArea, FaTerminal } from 'react-icons/fa';
 import "./Seo.css";
 
 const SEO = () => {
   return (
-    <main className="seo-container">
-
-      {/* ✅ SEO META */}
+    <main className="service-page">
       <Helmet>
-        <title>SEO Services in India | #1 SEO Company | Skyline Bussiness Solution</title>
+        {/* ✅ TITLE WITH DOMAIN BRANDING */}
+        <title>SEO Engineering & Organic Growth | Skyline Bussiness Solutions</title>
 
+        {/* ✅ META DESCRIPTION */}
         <meta 
           name="description" 
-          content="Skyline Bussiness Solution offers professional SEO services in India including on-page SEO, technical SEO, keyword research, and link building to improve your Google rankings and traffic." 
+          content="Dominate search results with Skyline Bussiness Solutions. Visit skylinebussinesssolutions.com for expert SEO, keyword research, and high-authority link building." 
         />
 
-        <meta 
-          name="keywords" 
-          content="SEO services India, SEO company India, search engine optimization, on page SEO, technical SEO, link building, Google ranking, Skyline Bussiness Solution" 
-        />
-
-        <link rel="canonical" href="https://yourdomain.com/seo-services" />
-
-        {/* Open Graph */}
-        <meta property="og:title" content="SEO Services | Skyline Bussiness Solution" />
-        <meta property="og:description" content="Improve your Google ranking and grow your business with expert SEO services." />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://yourdomain.com/seo-services" />
-
-        {/* Twitter */}
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="SEO Services | Skyline Bussiness Solution" />
-        <meta name="twitter:description" content="Drive organic traffic and rank higher on Google with our SEO strategies." />
+        {/* ✅ CANONICAL URL */}
+        <link rel="canonical" href="https://skylinebussinesssolutions.com/seo" />
       </Helmet>
 
-      {/* HEADER */}
-      <header>
-        <h1>SEO Services in India</h1>
-
-        <p>
-          At <strong>Skyline Bussiness Solution</strong>, we provide result-driven
-          SEO services that help your website rank higher on Google.
-          Our strategies are focused on increasing organic traffic,
-          improving search visibility, and generating quality leads
-          for your business.
-        </p>
+      {/* HERO SECTION */}
+      <header className="service-hero">
+        <div className="service-hero-content">
+          <span className="service-badge">SEARCH ENGINE ARCHITECTURE</span>
+          <h1 className="service-display">
+            Organic <br />
+            <span className="accent-text">Growth Engineering</span>
+          </h1>
+          <p className="service-intro">
+            At <strong>Skyline Bussiness Solutions</strong>, we don't just "optimize" for Google; we 
+            <strong> reverse-engineer search algorithms</strong>. Visit us at 
+            <strong> skylinebussinesssolutions.com</strong> to grow your business online.
+          </p>
+        </div>
       </header>
 
-      {/* SERVICES */}
-      <section>
-        <h2>Our SEO Services</h2>
+      <div className="service-container">
+        
+        {/* STRATEGY */}
+        <section className="strategy-section">
+          <div className="strategy-card">
+            <div className="strat-icon"><FaTerminal /></div>
+            <h3>Technical Rigor</h3>
+            <p>Optimizing Core Web Vitals, Schema markup, and crawl budgets to ensure search bots prioritize your domain.</p>
+          </div>
 
-        <ul>
-          <li>Keyword Research & Strategy</li>
-          <li>On-Page SEO Optimization</li>
-          <li>Technical SEO Improvements</li>
-          <li>Off-Page SEO & Link Building</li>
-          <li>Local SEO Optimization (Google My Business)</li>
-          <li>SEO Analytics & Performance Tracking</li>
-        </ul>
-      </section>
+          <div className="strategy-card">
+            <div className="strat-icon"><FaSearchPlus /></div>
+            <h3>Semantic Research</h3>
+            <p>Advanced keyword strategy and topic clusters to boost rankings.</p>
+          </div>
 
-      {/* STRATEGY */}
-      <section>
-        <h2>Advanced SEO Strategy</h2>
+          <div className="strategy-card">
+            <div className="strat-icon"><FaLink /></div>
+            <h3>Authority Building</h3>
+            <p>High-quality backlinks and outreach strategies for domain authority.</p>
+          </div>
+        </section>
 
-        <p>
-          We analyze your website structure, competitors, and target keywords
-          to build a powerful SEO strategy. Our focus is on content optimization,
-          technical improvements, and high-quality backlinks to ensure long-term
-          growth and better rankings.
-        </p>
-      </section>
+        {/* CAPABILITIES */}
+        <section className="capabilities-grid">
+          <div className="glass-card">
+            <FaCogs className="card-icon" />
+            <h3>Technical SEO Audit</h3>
+            <p>Complete website analysis for performance and ranking improvements.</p>
+          </div>
 
-      {/* WHY CHOOSE */}
-      <section>
-        <h2>Why Choose Skyline Bussiness Solution?</h2>
+          <div className="glass-card">
+            <FaMapMarkedAlt className="card-icon" />
+            <h3>Local SEO</h3>
+            <p>Rank your business in "near me" searches with optimized listings.</p>
+          </div>
 
-        <ul>
-          <li>Result-oriented SEO strategies</li>
-          <li>Latest Google algorithm techniques</li>
-          <li>In-depth keyword research</li>
-          <li>Transparent reporting & insights</li>
-          <li>Long-term organic growth</li>
-        </ul>
-      </section>
+          <div className="glass-card">
+            <FaChartArea className="card-icon" />
+            <h3>Analytics & Tracking</h3>
+            <p>Monitor keyword rankings, traffic, and conversions.</p>
+          </div>
+        </section>
 
-      {/* CTA */}
-      <section>
-        <h2>Grow Your Business with SEO</h2>
+        {/* WORKFLOW */}
+        <section className="workflow-section">
+          <div className="section-header">
+            <h2>The Ranking Lifecycle</h2>
+            <div className="line"></div>
+          </div>
 
-        <p>
-          SEO is one of the most powerful digital marketing strategies.
-          Skyline Bussiness Solution helps you build strong online visibility,
-          attract more customers, and achieve sustainable business growth.
-        </p>
-      </section>
+          <div className="workflow-steps">
+            <div className="step">
+              <span>01</span>
+              <h4>Audit</h4>
+              <p>Identify ranking issues and opportunities.</p>
+            </div>
 
-      {/* ✅ SCHEMA */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "Service",
-            "serviceType": "SEO Services",
-            "provider": {
-              "@type": "Organization",
-              "name": "Skyline Bussiness Solution",
-              "url": "https://yourdomain.com"
-            },
-            "areaServed": "India",
-            "description": "SEO services including on-page SEO, technical SEO, keyword research, and link building."
-          }),
-        }}
-      />
+            <div className="step">
+              <span>02</span>
+              <h4>Optimize</h4>
+              <p>Fix on-page SEO and technical errors.</p>
+            </div>
 
+            <div className="step">
+              <span>03</span>
+              <h4>Scale</h4>
+              <p>Grow authority and traffic consistently.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      {/* ✅ SCHEMA WITH DOMAIN */}
+      <script type="application/ld+json">
+        {JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "name": "SEO & Organic Growth",
+          "provider": {
+            "@type": "Organization",
+            "name": "Skyline Bussiness Solutions",
+            "url": "https://skylinebussinesssolutions.com"
+          },
+          "url": "https://skylinebussinesssolutions.com/seo",
+          "description": "Professional SEO services including audits, keyword research, and link building."
+        })}
+      </script>
     </main>
   );
 };

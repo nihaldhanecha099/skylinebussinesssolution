@@ -1,71 +1,181 @@
-.slider-container{
-position:relative;
-width:100%;
-height:80vh;
-overflow:hidden;
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;400;600;800&display=swap');
+
+.pro-hero-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background: #050505;
+  color: #ffffff;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  overflow: hidden;
 }
 
-.slider-image{
-width:100%;
-height:100%;
-object-fit:cover;
+/* 1. Video Layer */
+.video-background {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
 }
 
-/* Content on image */
-
-.slider-content{
-position:absolute;
-top:50%;
-left:50%;
-transform:translate(-50%,-50%);
-text-align:center;
-color:rgb(6, 5, 5);
-max-width:700px;
+.video-asset {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.4);
 }
 
-.slider-content h1{
-font-size:48px;
-margin-bottom:20px;
+.video-vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 30% 50%, transparent 0%, rgba(0,0,0,0.85) 100%);
+  z-index: 2;
 }
 
-.slider-content p{
-font-size:18px;
-margin-bottom:30px;
+/* 2. Container Logic */
+.pro-container {
+  position: relative;
+  z-index: 10;
+  height: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
-/* Buttons */
-
-.slider-buttons{
-display:flex;
-gap:20px;
-justify-content:center;
+/* 3. FIXED HEADER (Moved established tag to the right) */
+.hero-header {
+  display: flex;
+  justify-content: flex-end; /* Pushes everything to the right away from the logo */
+  align-items: center;
+  gap: 40px; /* Space between the two tags */
+  opacity: 0.8;
 }
 
-.btn-primary{
-padding:12px 28px;
-border:none;
-background:#2563eb;
-color:rgb(10, 6, 6);
-font-size:16px;
-border-radius:6px;
-cursor:pointer;
+.est-tag {
+  font-size: 0.6rem;
+  letter-spacing: 5px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.4); /* Subtler color so it doesn't distract */
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+  padding-right: 40px;
 }
 
-.btn-primary:hover{
-background:#1e40af;
+.status-indicator {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 2px;
 }
 
-.btn-secondary{
-padding:12px 28px;
-border:2px solid white;
-background:transparent;
-color:white;
-font-size:16px;
-border-radius:6px;
-cursor:pointer;
+.status-indicator .dot {
+  width: 6px;
+  height: 6px;
+  background: #00d4ff;
+  border-radius: 50%;
+  box-shadow: 0 0 12px rgba(0, 212, 255, 0.8);
+  animation: pulse 2s infinite;
 }
 
-.btn-secondary:hover{
-background:white;
-color:#111;
+/* 4. Typography Section */
+.hero-main {
+  max-width: 1000px;
+  margin-top: -2vh;
+}
+
+.hero-display {
+  font-size: clamp(3.5rem, 8vw, 6.5rem);
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: -3px;
+  margin-bottom: 30px;
+}
+
+.hero-sub-display {
+  font-weight: 200;
+  display: block;
+  color: rgba(255, 255, 255, 0.3);
+  letter-spacing: -1px;
+}
+
+/* 5. CTA Area */
+.hero-details {
+  display: flex;
+  gap: 60px;
+  align-items: flex-start;
+}
+
+.hero-lead {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  max-width: 400px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.hero-actions {
+  display: flex;
+  gap: 20px;
+}
+
+.btn-filled {
+  background: #ffffff;
+  color: #000;
+  border: none;
+  padding: 16px 36px;
+  font-weight: 800;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-ghost {
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 16px 36px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.btn-filled:hover { background: #00d4ff; }
+
+/* 6. Footer Stats */
+.hero-footer {
+  display: flex;
+  gap: 80px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 40px;
+}
+
+.stat-value {
+  display: block;
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.stat-label {
+  font-size: 0.65rem;
+  letter-spacing: 2px;
+  color: rgba(255, 255, 255, 0.4);
+  text-transform: uppercase;
+}
+
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.5; }
+  100% { opacity: 1; }
+}
+
+/* Mobile Fix */
+@media (max-width: 768px) {
+  .hero-header { justify-content: center; flex-direction: column; gap: 10px; }
+  .est-tag { border: none; padding: 0; }
+  .hero-details { flex-direction: column; }
 }

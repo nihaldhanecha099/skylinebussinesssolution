@@ -1,119 +1,130 @@
 import React from 'react';
 import { Helmet } from "react-helmet";
+import { FaHashtag, FaUsers, FaChartBar, FaBullseye, FaHandshake } from 'react-icons/fa';
 import "./InfluencerMarketing.css";
 
 const InfluencerMarketing = () => {
   return (
-    <main className="influencer-container">
-
-      {/* ✅ SEO META */}
+    <main className="service-page">
       <Helmet>
-        <title>Influencer Marketing Services | Skyline Bussiness Solution</title>
+        <title>Influencer Marketing Services | Skyline Bussiness Solutions</title>
 
         <meta 
           name="description" 
-          content="Boost your brand with influencer marketing services. Skyline Bussiness Solution connects you with top Instagram & YouTube influencers to increase reach, engagement, and sales." 
+          content="Grow your brand with influencer marketing services by Skyline Bussiness Solutions. We connect brands with high-authority creators to boost reach, engagement, and ROI." 
         />
 
-        <meta 
-          name="keywords" 
-          content="influencer marketing, Instagram influencers, YouTube influencers, brand promotion, social media marketing, Skyline Bussiness Solution" 
+        {/* ✅ Canonical URL */}
+        <link 
+          rel="canonical" 
+          href="https://skylinebussinesssolutions.com/influencer-marketing" 
         />
-
-        <link rel="canonical" href="https://yourdomain.com/influencer-marketing" />
-
-        {/* Open Graph */}
-        <meta property="og:title" content="Influencer Marketing Services | Skyline Bussiness Solution" />
-        <meta property="og:description" content="Grow your brand with powerful influencer marketing strategies and campaigns." />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://yourdomain.com/influencer-marketing" />
-
-        {/* Twitter */}
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Influencer Marketing Services | Skyline Bussiness Solution" />
-        <meta name="twitter:description" content="Connect with top influencers and boost your brand visibility and engagement." />
       </Helmet>
 
-      {/* HEADER */}
-      <header>
-        <h1>Influencer Marketing Services</h1>
+      {/* HERO */}
+      <header className="service-hero">
+        <div className="service-hero-content">
+          <span className="service-badge">SOCIAL AUTHORITY</span>
 
-        <p>
-          At <strong>Skyline Bussiness Solution</strong>, we help brands grow
-          their online presence through strategic influencer marketing.
-          By collaborating with trusted influencers and content creators,
-          we connect your brand with the right audience and build authentic
-          relationships that drive engagement and sales.
-        </p>
+          <h1 className="service-display">
+            Influencer <br />
+            <span className="accent-text">Marketing Hub</span>
+          </h1>
+
+          <p className="service-intro">
+            At <strong>Skyline Bussiness Solutions</strong>, we connect your brand with
+            trusted creators who already influence your target audience and drive real results.
+          </p>
+        </div>
       </header>
 
-      {/* SERVICES */}
-      <section>
-        <h2>Our Influencer Marketing Services</h2>
+      <div className="service-container">
 
-        <ul>
-          <li>Influencer Research & Outreach</li>
-          <li>Campaign Strategy & Planning</li>
-          <li>Instagram & YouTube Influencer Campaigns</li>
-          <li>Product Promotion & Brand Awareness</li>
-          <li>Content Collaboration with Creators</li>
-          <li>Campaign Performance Tracking</li>
-        </ul>
-      </section>
+        {/* STRATEGY */}
+        <section className="strategy-section">
+          <div className="strategy-card">
+            <div className="strat-icon"><FaBullseye /></div>
+            <h3>Micro-Targeting</h3>
+            <p>Reach niche audiences through high-engagement creators.</p>
+          </div>
 
-      {/* STRATEGY */}
-      <section>
-        <h2>Data-Driven Influencer Strategy</h2>
+          <div className="strategy-card">
+            <div className="strat-icon"><FaHashtag /></div>
+            <h3>Trend Strategy</h3>
+            <p>We align campaigns with viral trends and platform algorithms.</p>
+          </div>
 
-        <p>
-          We analyze audience demographics, engagement rates, and influencer
-          credibility to ensure your brand partners with creators who truly
-          influence your target market. Our campaigns focus on authentic
-          storytelling and meaningful engagement.
-        </p>
-      </section>
+          <div className="strategy-card">
+            <div className="strat-icon"><FaHandshake /></div>
+            <h3>Creator Partnerships</h3>
+            <p>Long-term influencer collaborations for sustainable growth.</p>
+          </div>
+        </section>
 
-      {/* WHY CHOOSE */}
-      <section>
-        <h2>Why Choose Skyline Bussiness Solution?</h2>
+        {/* SERVICES */}
+        <section className="capabilities-grid">
+          <div className="glass-card">
+            <FaUsers className="card-icon" />
+            <h3>Creator Discovery</h3>
+            <p>Find influencers based on audience data and performance.</p>
+          </div>
 
-        <ul>
-          <li>Access to a wide network of influencers</li>
-          <li>Strategic campaign planning</li>
-          <li>Transparent performance tracking</li>
-          <li>Creative content collaboration</li>
-          <li>Better brand visibility and audience reach</li>
-        </ul>
-      </section>
+          <div className="glass-card">
+            <FaChartBar className="card-icon" />
+            <h3>Performance Tracking</h3>
+            <p>Track clicks, impressions, and ROI in real-time.</p>
+          </div>
 
-      {/* CTA */}
-      <section>
-        <h2>Grow Your Brand with Influencers</h2>
+          <div className="glass-card">
+            <FaBullseye className="card-icon" />
+            <h3>Campaign Execution</h3>
+            <p>Launch and scale campaigns for maximum reach.</p>
+          </div>
+        </section>
 
-        <p>
-          Influencer marketing is one of the most powerful ways to build
-          trust with modern consumers. Skyline Bussiness Solution helps
-          businesses create impactful influencer campaigns that increase
-          brand awareness, engagement, and conversions.
-        </p>
-      </section>
+        {/* WORKFLOW */}
+        <section className="workflow-section">
+          <div className="section-header">
+            <h2>Campaign Process</h2>
+            <div className="line"></div>
+          </div>
 
-      {/* ✅ SCHEMA MARKUP */}
+          <div className="workflow-steps">
+            <div className="step">
+              <span>01</span>
+              <h4>Research</h4>
+              <p>Identify ideal influencers for your niche.</p>
+            </div>
+
+            <div className="step">
+              <span>02</span>
+              <h4>Execution</h4>
+              <p>Launch influencer campaigns with strong creatives.</p>
+            </div>
+
+            <div className="step">
+              <span>03</span>
+              <h4>Scaling</h4>
+              <p>Scale campaigns based on performance data.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      {/* SCHEMA */}
       <script type="application/ld+json">
         {JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Service",
-          "serviceType": "Influencer Marketing Services",
+          "name": "Influencer Marketing Services",
           "provider": {
             "@type": "Organization",
-            "name": "Skyline Bussiness Solution",
-            "url": "https://yourdomain.com"
+            "name": "Skyline Bussiness Solutions",
+            "url": "https://skylinebussinesssolutions.com"
           },
-          "areaServed": "Worldwide",
-          "description": "Influencer marketing services including Instagram and YouTube campaigns, brand promotions, and content collaborations."
+          "description": "Influencer marketing services including creator outreach, campaign management, and analytics."
         })}
       </script>
-
     </main>
   );
 };

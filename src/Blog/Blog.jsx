@@ -122,15 +122,21 @@ const Blog = () => {
     <div className="blog-page">
       {/* SEO Meta */}
       <Helmet>
-        <title>Skyline Business Solutions Blog & Articles</title>
+        <title>Skyline Bussiness Solution | Blogs & Articles</title>
         <meta
           name="description"
-          content="Explore blogs and articles by Skyline Business Solutions on SEO, web development, digital marketing, and more to grow your business online."
+          content="Explore blogs and articles by Skyline Bussiness Solution at skylinebussinesssolutions.com on SEO, web development, digital marketing, and business growth."
         />
         <meta name="robots" content="index, follow" />
+        <link
+          rel="canonical"
+          href="https://skylinebussinesssolutions.com/blog"
+        />
       </Helmet>
 
-      <h1 className="main-title">Skyline Business Solutions Knowledge Hub</h1>
+      <h1 className="main-title">
+        Skyline Bussiness Solution Knowledge Hub
+      </h1>
 
       {/* BLOG SECTION */}
       <h2 className="section-title">Our Blogs</h2>
@@ -139,7 +145,7 @@ const Blog = () => {
           <article className="blog-card" key={item.id}>
             <img
               src={item.img}
-              alt={`${item.alt} - Skyline Business Solutions`}
+              alt={`${item.alt} - Skyline Bussiness Solution`}
               loading="lazy"
               className="blog-img"
             />
@@ -159,7 +165,7 @@ const Blog = () => {
           <article className="article-card" key={item.id}>
             <img
               src={item.img}
-              alt={`${item.alt} - Skyline Business Solutions`}
+              alt={`${item.alt} - Skyline Bussiness Solution`}
               loading="lazy"
               className="blog-img"
             />

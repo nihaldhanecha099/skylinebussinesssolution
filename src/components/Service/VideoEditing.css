@@ -1,113 +1,118 @@
-.video-container{
-max-width:1100px;
-margin:80px auto;
-padding:60px 40px;
-border-radius:16px;
-background:#0f0f0f;
-box-shadow:0 20px 50px rgba(0,0,0,0.6);
-font-family:'Poppins',sans-serif;
-position:relative;
-overflow:hidden;
-color:#ffffff;
-line-height:1.8;
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;400;600;800&display=swap');
+
+/* Main Wrapper */
+.video-container {
+  max-width: 1400px; /* Matching your wider site layout */
+  margin: 0 auto;
+  padding: 140px 8% 100px; /* Extra top padding for your fixed navbar */
+  background-color: #050505; /* Your site's true black */
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: #fff;
+  line-height: 1.8;
+  position: relative;
+  overflow: hidden;
 }
 
-/* Decorative glow */
-
-.video-container::before{
-content:"";
-position:absolute;
-width:300px;
-height:300px;
-background:radial-gradient(circle,#8b5cf6 0%,transparent 70%);
-top:-120px;
-right:-120px;
-opacity:0.25;
+/* Matching the Radial Glow from the SEO Viewport */
+.video-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 0% 0%, rgba(0, 212, 255, 0.12) 0%, transparent 45%);
+  pointer-events: none;
+  z-index: 0;
 }
 
-/* Main Heading */
-
-.video-container h1{
-font-size:40px;
-text-align:center;
-margin-bottom:25px;
-color:#ffffff;
-letter-spacing:1px;
+/* Heading - Matching "Organic Growth Engineering" Style */
+.video-container h1 {
+  font-size: clamp(2.5rem, 8vw, 6rem); /* Responsive fluid typography */
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: -3px;
+  text-align: left; /* Shifted left to match viewport screenshot */
+  margin-bottom: 40px;
+  color: #fff;
+  position: relative;
+  z-index: 1;
 }
 
-/* Paragraph */
-
-.video-container p{
-font-size:17px;
-color:#d1d1d1;
-margin-bottom:25px;
-text-align:center;
-line-height:1.6;
+/* Intro Paragraph with Cyan Accent Border */
+.video-container > p {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.5);
+  max-width: 750px;
+  margin: 0 0 80px 0;
+  text-align: left;
+  border-left: 2px solid #00d4ff;
+  padding-left: 30px;
+  position: relative;
+  z-index: 1;
 }
 
-/* Section Titles */
-
-.video-container h2{
-margin-top:35px;
-margin-bottom:15px;
-color:#8b5cf6;
-font-size:24px;
-border-bottom:2px solid #8b5cf6;
-display:inline-block;
-padding-bottom:5px;
+/* Section Titles (e.g., "Our Video Editing Services") */
+.video-container h2 {
+  font-size: 0.8rem;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: #00d4ff;
+  margin-top: 60px;
+  margin-bottom: 30px;
+  font-weight: 800;
+  display: block;
+  border: none;
 }
 
-/* List Layout */
-
-.video-container ul{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:18px;
-margin-top:15px;
-padding:0;
+/* Grid Layout for Service Cards */
+.video-container ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+  padding: 0;
+  margin-bottom: 80px;
 }
 
-/* List Cards */
-
-.video-container li{
-list-style:none;
-background:#1a1a1a;
-padding:15px 18px;
-border-radius:10px;
-font-size:15px;
-border:1px solid #2a2a2a;
-transition:0.35s;
+/* Glass-morphism Cards */
+.video-container li {
+  list-style: none;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 40px;
+  border-radius: 24px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  transition: all 0.4s ease;
+  position: relative;
 }
 
-/* Hover effect */
-
-.video-container li:hover{
-transform:translateY(-6px) scale(1.02);
-border-color:#8b5cf6;
-box-shadow:0 10px 25px rgba(139,92,246,0.25);
-color:#a78bfa;
+/* Hover Effect - Matches the Cyan theme */
+.video-container li:hover {
+  transform: translateY(-10px);
+  border-color: #00d4ff;
+  background: rgba(255, 255, 255, 0.04);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  color: #00d4ff;
 }
 
-/* Brand Highlight */
-
-.video-container strong{
-color:#a78bfa;
+/* Brand Highlight Color */
+.video-container strong {
+  color: #fff; /* Keeping strong text white for readability on dark */
 }
 
-/* Responsive */
-
-@media (max-width:768px){
-
-.video-container{
-padding:40px 20px;
-}
-
-.video-container h1{
-font-size:28px;
-}
-
-.video-container ul{
-grid-template-columns:1fr;
-}
-
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .video-container {
+    padding: 100px 5% 60px;
+  }
+  
+  .video-container h1 {
+    font-size: 3.5rem;
+    letter-spacing: -1px;
+  }
+  
+  .video-container > p {
+    font-size: 1.1rem;
+  }
 }

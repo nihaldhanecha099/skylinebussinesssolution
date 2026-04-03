@@ -66,12 +66,12 @@ const Project = () => {
 
       {/* ✅ SEO META */}
       <Helmet>
-        <title>Our Projects | Skyline Business Solutions Portfolio</title>
+        <title>Our Projects | Skyline Bussiness Solution Portfolio</title>
         <meta 
           name="description" 
-          content="Explore Skyline Business Solutions portfolio including web development, branding, digital marketing, and software projects delivered to clients worldwide." 
+          content="Explore Skyline Bussiness Solution portfolio at skylinebussinesssolutions.com including web development, branding, digital marketing, and software projects delivered to clients worldwide." 
         />
-        <link rel="canonical" href="https://yourdomain.com/projects" />
+        <link rel="canonical" href="https://skylinebussinesssolutions.com/projects" />
       </Helmet>
 
       <header>
@@ -89,7 +89,7 @@ const Project = () => {
               {/* ✅ IMAGE SEO */}
               <img 
                 src={project.image} 
-                alt={`${project.title} - Skyline Bussiness Solutions project`}
+                alt={`${project.title} - Skyline Bussiness Solution project`}
                 loading="lazy"
               />
 

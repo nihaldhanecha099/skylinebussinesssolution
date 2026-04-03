@@ -1,115 +1,143 @@
 import React from 'react';
 import { Helmet } from "react-helmet";
+import { FaPalette, FaBezierCurve, FaLayerGroup, FaBullhorn, FaDraftingCompass } from 'react-icons/fa';
 import "./GraphicDesign.css";
 
 const GraphicDesign = () => {
   return (
-    <main className="graphic-container">
-
-      {/* ✅ SEO META */}
+    <main className="service-page">
       <Helmet>
-        <title>Graphic Design Services | Skyline Bussiness Solution</title>
+        {/* ✅ TITLE */}
+        <title>Graphic Design & Branding Services | Skyline Bussiness Solutions</title>
 
+        {/* ✅ META */}
         <meta 
           name="description" 
-          content="Professional graphic design services including logo design, branding, social media creatives, and marketing graphics by Skyline Bussiness Solution." 
+          content="Professional graphic design and branding services by Skyline Bussiness Solutions. Logo design, UI/UX graphics, and marketing creatives that boost your brand identity." 
         />
 
-        <meta 
-          name="keywords" 
-          content="graphic design services, logo design, branding, social media design, marketing creatives, Skyline Bussiness Solution" 
-        />
+        {/* ✅ CANONICAL */}
+        <link rel="canonical" href="https://skylinebussinesssolutions.com/graphic-design" />
 
-        <link rel="canonical" href="https://yourdomain.com/graphic-design" />
-
-        {/* Open Graph */}
-        <meta property="og:title" content="Graphic Design Services | Skyline Bussiness Solution" />
-        <meta property="og:description" content="Creative and professional graphic design services for your business growth." />
+        {/* ✅ OPEN GRAPH */}
+        <meta property="og:title" content="Graphic Design Services | Skyline Bussiness Solutions" />
+        <meta property="og:description" content="Logo design, branding, UI/UX graphics, and social media creatives." />
+        <meta property="og:url" content="https://skylinebussinesssolutions.com/graphic-design" />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://yourdomain.com/graphic-design" />
-
-        {/* Twitter */}
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Graphic Design Services | Skyline Bussiness Solution" />
-        <meta name="twitter:description" content="High-quality logo, branding, and marketing creatives for your business." />
       </Helmet>
 
-      {/* HEADER */}
-      <header>
-        <h1>Creative Graphic Design Services</h1>
+      {/* HERO */}
+      <header className="service-hero">
+        <div className="service-hero-content">
+          <span className="service-badge">VISUAL ARCHITECTURE</span>
 
-        <p>
-          At <strong>Skyline Bussiness Solution</strong>, we create visually
-          powerful graphic designs that help businesses communicate their
-          brand message clearly and professionally.
-        </p>
+          <h1 className="service-display">
+            Creative <br />
+            <span className="accent-text">Graphic Design</span>
+          </h1>
+
+          <p className="service-intro">
+            At <strong>Skyline Bussiness Solutions</strong>, we transform your brand into 
+            <strong> high-impact visuals</strong> that capture attention and build recognition.
+          </p>
+        </div>
       </header>
 
-      {/* SERVICES */}
-      <section>
-        <h2>Our Graphic Design Solutions</h2>
+      <div className="service-container">
+        
+        {/* STRATEGY */}
+        <section className="strategy-section">
 
-        <ul>
-          <li>Logo Design & Brand Identity</li>
-          <li>Social Media Post Design</li>
-          <li>Business Cards & Stationery</li>
-          <li>Marketing Banners & Posters</li>
-          <li>Website & UI Graphics</li>
-          <li>Advertising Creatives</li>
-        </ul>
-      </section>
+          <div className="strategy-card">
+            <div className="strat-icon"><FaBezierCurve /></div>
+            <h3>Vector Precision</h3>
+            <p>Scalable designs that look perfect across all devices and formats.</p>
+          </div>
 
-      {/* STRATEGY */}
-      <section>
-        <h2>Design That Supports Your Marketing</h2>
+          <div className="strategy-card">
+            <div className="strat-icon"><FaPalette /></div>
+            <h3>Color Psychology</h3>
+            <p>We use proven color theory to influence user emotions and decisions.</p>
+          </div>
 
-        <p>
-          Our designs are strategically created to support your digital marketing
-          campaigns. We ensure every visual reflects your brand identity and
-          improves customer engagement.
-        </p>
-      </section>
+          <div className="strategy-card">
+            <div className="strat-icon"><FaLayerGroup /></div>
+            <h3>Visual Hierarchy</h3>
+            <p>Designs structured to guide attention toward key actions.</p>
+          </div>
 
-      {/* WHY CHOOSE */}
-      <section>
-        <h2>Why Choose Skyline Bussiness Solution?</h2>
+        </section>
 
-        <ul>
-          <li>Modern and creative design concepts</li>
-          <li>Custom designs tailored to your brand</li>
-          <li>High-quality and professional visuals</li>
-          <li>Fast delivery and reliable support</li>
-          <li>Designs optimized for marketing</li>
-        </ul>
-      </section>
+        {/* SERVICES */}
+        <section className="capabilities-grid">
 
-      {/* CTA */}
-      <section>
-        <h2>Build a Strong Visual Brand</h2>
+          <div className="glass-card">
+            <FaDraftingCompass className="card-icon" />
+            <h3>Brand Identity</h3>
+            <p>Logos, typography, and complete brand guidelines.</p>
+          </div>
 
-        <p>
-          A strong visual identity makes your business memorable. Our graphic
-          design services help you create impactful visuals that attract and
-          retain customers.
-        </p>
-      </section>
+          <div className="glass-card">
+            <FaBullhorn className="card-icon" />
+            <h3>Marketing Creatives</h3>
+            <p>Social media posts, banners, and ads that convert.</p>
+          </div>
+
+          <div className="glass-card">
+            <FaLayerGroup className="card-icon" />
+            <h3>UI/UX Graphics</h3>
+            <p>Icons and visuals that enhance usability and design quality.</p>
+          </div>
+
+        </section>
+
+        {/* WORKFLOW */}
+        <section className="workflow-section">
+          <div className="section-header">
+            <h2>Our Design Process</h2>
+            <div className="line"></div>
+          </div>
+
+          <div className="workflow-steps">
+
+            <div className="step">
+              <span>01</span>
+              <h4>Concept</h4>
+              <p>Understanding your goals and creating design directions.</p>
+            </div>
+
+            <div className="step">
+              <span>02</span>
+              <h4>Refine</h4>
+              <p>Turning ideas into polished, high-quality visuals.</p>
+            </div>
+
+            <div className="step">
+              <span>03</span>
+              <h4>Deliver</h4>
+              <p>Providing ready-to-use files for web and print.</p>
+            </div>
+
+          </div>
+        </section>
+
+      </div>
 
       {/* ✅ SCHEMA */}
       <script type="application/ld+json">
         {JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Service",
-          "serviceType": "Graphic Design Services",
+          "name": "Graphic Design & Branding Services",
           "provider": {
             "@type": "Organization",
-            "name": "Skyline Bussiness Solution",
-            "url": "https://yourdomain.com"
+            "name": "Skyline Bussiness Solutions",
+            "url": "https://skylinebussinesssolutions.com"
           },
           "areaServed": "Worldwide",
-          "description": "Graphic design services including logo design, branding, social media creatives, and marketing graphics."
+          "description": "Logo design, branding, marketing creatives, and UI/UX design services."
         })}
       </script>
-
     </main>
   );
 };
